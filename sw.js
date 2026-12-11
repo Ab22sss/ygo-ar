@@ -1,6 +1,6 @@
 // Offline after the first open. The page itself is kept on the first visit, the card data and every card picture
 // are kept as they are seen, and every later visit is answered from the device.
-const CACHE = 'ygo-v4';
+const CACHE = 'ygo-v5';
 // Card pictures are the publisher's, served from their CDN; each one is kept the first time it is seen so a deck
 // already looked at plays offline.
 const CARDS = 'ygo-cards-v1';
