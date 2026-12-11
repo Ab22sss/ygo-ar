@@ -1,0 +1,11 @@
+{
+  "name": "مبارزة الأبطال",
+  "short_name": "مبارزة",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#16100a",
+  "theme_color": "#c9a227",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
