@@ -1,9 +1,8 @@
-# Third-party assets
+# Third-party art
 
-Files here are not ours. They are character images ripped from the game Yu-Gi-Oh! Duel Links (Konami), used as the
-face of each duelist on the setup, ladder and duel screens. All rights belong to their owners; the game code is AGPL
-and lives in `source/`, this folder is the only place art we do not own is kept.
+The character portraits this game shows are not stored here. Each one is a URL into the wiki that hosts the Yu-Gi-Oh!
+Duel Links character art (static.wikia.nocookie.net), fetched by the browser the first time a duelist appears and kept
+on the device from then on, the same way a card picture is fetched from the publisher's card CDN. The code holds only
+the URL and the square, in `src/game/portraits.ts`; no picture file is shipped or redistributed from this repository.
 
-`duel-links-portraits/` holds 13 square 256x256 face crops, one per duelist that has art:
-yugi, yami (Atem), kaiba, joey, mai, marik, bakura, pegasus, ishizu, jaden, yusei, jack, akiza.
-Every other character keeps their ace monster card as the face (see `src/game/portraits.ts`).
+All rights to that art belong to their owners (Konami). The game's own code is AGPL and lives in `source/`.
