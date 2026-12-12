@@ -6,7 +6,7 @@
 // (which is exactly what happened with the fixed ygo-v5 name). Hashed files under /assets/ can never be stale, so they
 // are cache-first. Data and pictures that keep a stable name are network-first with a cache fallback, so a phone that
 // is online reads the current text and a phone that is offline still plays.
-const BUILD = '018b42fb3f';
+const BUILD = 'f5093abacd';
 const SHELL = `ygo-shell-${BUILD}`;
 // Card pictures are the publisher's, served from their CDN; each one is kept the first time it is seen so a deck
 // already looked at plays offline.
